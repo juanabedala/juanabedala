@@ -59,4 +59,4 @@ Varios de los proyectos presentados se encuentran en uso productivo o comercial.
 
 * 🌐 **Web:** [neuro.uy](https://neuro.uy)
 * 💻 **GitHub:** [@Juanabedala](https://github.com/Juanabedala)
-* *(Puedes agregar aquí tu enlace de LinkedIn o correo profesional)*
+* juanabedala@gmail.com
